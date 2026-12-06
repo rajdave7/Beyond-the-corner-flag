@@ -1,0 +1,22 @@
+{
+  "n_corners": 12417,
+  "n_matches": 1310,
+  "n_competition_seasons": 13,
+  "shot_rate": 0.39075461061448014,
+  "goal_rate": 0.04091165337843279,
+  "xg_per_corner": 0.04351770035174357,
+  "variance_components": {
+    "taker": {
+      "units": 183,
+      "split_half_r": 0.06985638351007527,
+      "spearman_brown": 0.130590207408745
+    },
+    "team_season": {
+      "units": 87,
+      "split_half_r": 0.3579679245737588,
+      "spearman_brown": 0.5272111632329142
+    }
+  },
+  "auc_minute_only": 0.5029086471792419,
+  "auc_full": 0.6648527000674015
+}

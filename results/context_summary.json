@@ -1,0 +1,9 @@
+{
+  "n": 12417,
+  "matches": 1310,
+  "goal_rate": 0.04091165337843279,
+  "shot_rate": 0.39075461061448014,
+  "xg": 0.04351770035174357,
+  "excluded_missing_coordinates": 0,
+  "spearman_corners_vs_corner_goals_nonzero_team_matches": 0.25258299877741114
+}

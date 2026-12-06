@@ -1,0 +1,23 @@
+,coef,se,p
+Intercept,0.0128,0.0623,0.8378
+"C(delivery, Treatment('Inswinging'))[T.Outswinging]",0.1485,0.0647,0.0217
+"C(delivery, Treatment('Inswinging'))[T.Short]",0.0403,0.1377,0.7698
+"C(delivery, Treatment('Inswinging'))[T.Straight]",0.0994,0.0647,0.1243
+"C(delivery, Treatment('Inswinging'))[T.Unspecified]",0.1062,0.1004,0.2899
+"C(zone, Treatment('mid-central'))[T.6yd-central]",-0.8456,0.0457,0.0
+"C(zone, Treatment('mid-central'))[T.6yd-far]",-2.3587,0.2182,0.0
+"C(zone, Treatment('mid-central'))[T.6yd-near]",-1.1625,0.1113,0.0
+"C(zone, Treatment('mid-central'))[T.edge-central]",0.0255,0.2791,0.9272
+"C(zone, Treatment('mid-central'))[T.edge-far]",-1.6272,0.3828,0.0
+"C(zone, Treatment('mid-central'))[T.edge-near]",-1.0,0.1691,0.0
+"C(zone, Treatment('mid-central'))[T.mid-far]",-1.0642,0.1222,0.0
+"C(zone, Treatment('mid-central'))[T.mid-near]",-0.8925,0.0977,0.0
+C(competition)[T.Frauen Bundesliga],0.0259,0.0915,0.7767
+C(competition)[T.Liga F],0.0187,0.0635,0.7681
+C(competition)[T.NWSL],-0.0169,0.0952,0.859
+C(competition)[T.Serie A Women],0.066,0.0882,0.4543
+C(competition)[T.UEFA Women's Euro],0.2383,0.0965,0.0135
+C(competition)[T.Women's World Cup],0.1946,0.0739,0.0084
+C(minute_bin)[T.31-60],0.0171,0.0513,0.7388
+C(minute_bin)[T.61-90],0.069,0.0479,0.1498
+C(minute_bin)[T.90+],-0.0332,0.0891,0.7097
